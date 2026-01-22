@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trainspotting: Die Kunst des Zugbeobachtens</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        section {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: #555;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .content-image {
+            width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: #fff;
+            position: absolute;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Trainspotting: Die Kunst des Zugbeobachtens</h1>
+</header>
+
+<section>
+    <h2>Was ist Trainspotting?</h2>
+    <p>Trainspotting ist die Leidenschaft, Züge zu beobachten und zu dokumentieren. Es geht dabei nicht nur um das bloße Beobachten, sondern auch um das Sammeln von Daten über die Züge – von deren Modellen bis hin zu den verschiedenen Strecken und Linien. Trainspotter, wie die Enthusiasten genannt werden, haben oft ein tiefes Interesse an der Technik und Geschichte der Eisenbahn.</p>
+    
+    <h2>Die Faszination von Trainspotting</h2>
+    <p>Für viele Trainspotter ist es nicht nur ein Hobby, sondern eine lebenslange Leidenschaft. Sie besuchen verschiedene Bahnhöfe und Gleise, um seltene Züge oder besondere Modelle zu entdecken. Es ist eine Möglichkeit, die Technik der Züge zu verstehen und eine Verbindung zur Geschichte der Eisenbahn zu entwickeln. Manche machen es alleine, andere tauschen sich in Communities aus.</p>
+    
+    <h2>Warum machen es so viele Menschen?</h2>
+    <p>Die Faszination für Züge geht oft über den reinen Transportzweck hinaus. Züge haben eine besondere Bedeutung in vielen Kulturen und sind oft mit Erlebnissen oder Reisen verbunden. Der Akt des Beobachtens, Sammelns und Dokumentierens wird zu einer persönlichen Entdeckungsreise, bei der jeder Zug eine neue Geschichte erzählt.</p>
+    
+    <h2>Die Ausrüstung eines Trainspotters</h2>
+    <p>Ein Trainspotter benötigt nicht viel, aber eine gute Ausrüstung ist von Vorteil. Dazu gehören:</p>
+    <ul>
+        <li><strong>Feldstecher:</strong> Um Züge aus der Ferne genau zu betrachten.</li>
+        <li><strong>Notizbuch:</strong> Zum Aufschreiben von Informationen über die Züge und Strecken.</li>
+        <li><strong>Kamera:</strong> Viele Trainspotter fotografieren ihre Beobachtungen.</li>
+    </ul>
+
+    <img src="https://via.placeholder.com/1200x600.png?text=Trainspotting+Beobachtung" alt="Zugbeobachtung" class="content-image">
+
+    <h2>Die beliebtesten Bahnhöfe und Strecken</h2>
+    <p>Es gibt weltweit viele beliebte Orte für Trainspotting. Einige der bekanntesten Bahnhöfe und Strecken für Zugbeobachter sind:</p>
+    <ul>
+        <li><strong>London King's Cross:</strong> Ein historischer Bahnhof mit einer Vielzahl von Zugverbindungen.</li>
+        <li><strong>Zurich Hauptbahnhof:</strong> Einer der zentralen Knotenpunkte in Europa.</li>
+        <li><strong>Yamanote Line in Tokio:</strong> Eine der berühmtesten Zuginfrastrukturen in Japan.</li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2026 Trainspotting Enthusiasten. Alle Rechte vorbehalten.</p>
+</footer>
+
+</body>
+</html>
