@@ -1,0 +1,19 @@
+local spotPart = script.Parent
+local gesichteteZuege = {}
+local anzahl = 0
+
+spotPart.Touched:Connect(function(hit)
+    local zugModel = hit:FindFirstAncestorOfClass("Model")
+
+    if zugModel and zugModel.Parent and zugModel.Parent.Name == "Trains" then
+        if not gesichteteZuege[zugModel] then
+            gesichteteZuege[zugModel] = true
+            anzahl += 1
+
+            print("🚆 Zug gesichtet!")
+            print("Zugname:", zugModel.Name)
+            print("Gesamt gesichtet:", anzahl)
+            print("----------------------")
+        end
+    end
+end)
